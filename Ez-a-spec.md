@@ -1,1 +1,1 @@
-Welcome to the greehouseinterior.github.com wiki!
+Ez lesz majd a spec
